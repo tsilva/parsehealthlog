@@ -28,7 +28,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Python and uv
-        uses: tsilva/.github/.github/actions/setup-python-uv@153500faffa5d4c485be870968f56289f2151f5c
+        uses: tsilva/.github/.github/actions/setup-python-uv@aa93a1f3e7d45cc53bdbe13d0c818c5f379c0306
         with:
           python-version: ${{ matrix.python-version }}
           working-directory: ${{ github.workspace }}
