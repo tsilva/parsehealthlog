@@ -6,6 +6,13 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/parsehealthlog/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/tsilva/parsehealthlog/ci.yml?branch=main&amp;label=CI" alt="CI workflow status on main" /></a>
+  <a href="https://pypi.org/project/parsehealthlog/"><img src="https://img.shields.io/pypi/v/parsehealthlog?label=PyPI" alt="Latest parsehealthlog version on PyPI" /></a>
+  <a href="https://github.com/tsilva/parsehealthlog/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/Python-%E2%89%A53.10-blue" alt="Python 3.10 or newer" /></a>
+  <a href="https://github.com/tsilva/parsehealthlog/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 parsehealthlog combines a date-sectioned Markdown health journal with optional
 lab CSVs and medical exam files. It writes one newest-first `health_log.md`
 with sections for the sources you supplied.
