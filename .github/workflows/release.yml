@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: tsilva/.github/.github/actions/setup-python-uv@8fe53f0c4e69f3a47ffe753516ea1e5b0ebb9b45
+      - uses: tsilva/.github/.github/actions/setup-python-uv@c73183789a39ae9cb2543ae5c3059c8cbe64121a
         with:
           python-version: "3.12"
           enable-cache: "true"
@@ -112,7 +112,7 @@ jobs:
           else
             echo "fully_published=false" >> "$GITHUB_OUTPUT"
           fi
-      - uses: tsilva/.github/.github/actions/setup-python-uv@8fe53f0c4e69f3a47ffe753516ea1e5b0ebb9b45
+      - uses: tsilva/.github/.github/actions/setup-python-uv@c73183789a39ae9cb2543ae5c3059c8cbe64121a
         if: steps.check-version.outputs.fully_published == 'false'
         with:
           uv-only: "true"
@@ -130,7 +130,7 @@ jobs:
       contents: write
     steps:
       - name: Create GitHub release
-        uses: tsilva/.github/.github/actions/publish-github-package-release@0754b41e54f0b6cf7682de46e7d4d50ca3abe6c0
+        uses: tsilva/.github/.github/actions/publish-github-package-release@c73183789a39ae9cb2543ae5c3059c8cbe64121a
         with:
           tag: ${{ needs.build.outputs.tag }}
 
